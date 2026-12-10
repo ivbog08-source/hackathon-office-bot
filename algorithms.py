@@ -1,0 +1,182 @@
+with open("INPUT.txt",'r') as f,open("OUTPUT.txt",'w') as g:
+    file=f.readline().split()
+    A,B,C,K=int(file[0]),int(file[1]),int(file[2]),int(file[3])
+    spis=[]
+    for one in range(A+1):
+        for two in range(B+1):
+            for three in range(C+1):
+                if one+two*2+three*3>=K:
+                    key=True
+                    for i in spis:
+                        if i[0]<=one and i[1]<=two and i[2]<=three:
+                            key=False
+                            break
+                    if key:
+                        spis.append((one,two,three))
+                    break
+    print(len(spis))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
